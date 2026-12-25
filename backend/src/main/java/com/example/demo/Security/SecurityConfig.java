@@ -47,6 +47,8 @@ public class SecurityConfig {
             )
             .authorizeHttpRequests(auth -> auth
 
+                .requestMatchers("/actuator/health", "/actuator/health/**").permitAll()
+
                 // Public login and self-service registration
                 .requestMatchers("/api/auth/admin/**").hasRole("ADMIN")
                 .requestMatchers(HttpMethod.POST, "/api/auth/register").permitAll()
