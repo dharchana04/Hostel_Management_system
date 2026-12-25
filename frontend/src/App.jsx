@@ -2,9 +2,9 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { AuthProvider } from "./context/AuthContext";
 import Navbar from "./components/Navbar";
 import ProtectedRoute from "./components/ProtectedRoute";
-import Login from "./Pages/Login";
-import Register from "./Pages/Register";
-import Rooms from "./Pages/Rooms";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Rooms from "./pages/Rooms";
 
 function App() {
   return (
